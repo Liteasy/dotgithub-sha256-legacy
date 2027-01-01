@@ -7,7 +7,7 @@ Thanks for using Liteasy! Here is where to find help.
 - Read the product documentation in the app (**Help** menu) or on the
   [website](https://liteasyclaw.com).
 - Ask the community in [GitHub Discussions](https://github.com/Liteasy/liteasy-app/discussions)
-  or on the [community forum](https://community.liteasyclaw.com).
+  or on the [community forum](https://community.staging.liteasyclaw.com/).
 - For in-app help articles and the user manual, see
   [`apps/desktop/src/app/features/help`](https://github.com/Liteasy/liteasy-app/tree/main/apps/desktop/src/app/features/help).
 
