@@ -5,7 +5,7 @@
 <br/>
 
 [![Website](https://img.shields.io/badge/Website-liteasyclaw.com-0B1B33?style=for-the-badge&logo=googlechrome&logoColor=white)](https://liteasyclaw.com)
-[![Community](https://img.shields.io/badge/Community-Forum-1E5B8F?style=for-the-badge&logo=discourse&logoColor=white)](https://community.liteasyclaw.com)
+[![Community](https://img.shields.io/badge/Community-Forum-1E5B8F?style=for-the-badge&logo=discourse&logoColor=white)](https://community.staging.liteasyclaw.com/)
 [![License](https://img.shields.io/badge/License-MPL--2.0-2E8B57?style=for-the-badge)](https://github.com/Liteasy/liteasy-app/blob/main/LICENSE)
 
 **先读懂你最想知道的，再像研究者一样深入探索。**
@@ -98,7 +98,16 @@ flowchart LR
 - 🔐 **Security issue?** Please report it privately following
   [`SECURITY.md`](https://github.com/Liteasy/liteasy-app/blob/main/SECURITY.md).
 - 💬 **Want to try Liteasy?** Visit [liteasyclaw.com](https://liteasyclaw.com) or join the
-  [community forum](https://community.liteasyclaw.com).
+  [community forum](https://community.staging.liteasyclaw.com/).
+
+## Maintainers
+
+The organization admin team maintains the repositories and handles private reports:
+
+- [@Hash012](https://github.com/Hash012)
+- [@Exyeus](https://github.com/Exyeus)
+- [@ycl-berserk](https://github.com/ycl-berserk)
+- [@Marks-L](https://github.com/Marks-L)
 
 ## License and trademarks
 
